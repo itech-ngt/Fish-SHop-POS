@@ -1,0 +1,6 @@
+{
+  "name": "FreshFish POS",
+  "description": "Comprehensive Point of Sale, inventory management, real-time stock updates, and digital/printed billing for fish markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

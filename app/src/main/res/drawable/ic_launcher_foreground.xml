@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Group centered in 108x108 within safe 66dp zone (21 to 87 range) -->
+    <!-- Fish main body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,54 C28,42 42,35 64,37 C75,38 84,47 88,54 C84,61 75,70 64,71 C42,73 28,66 24,54 Z" />
+    
+    <!-- Tail fin -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M27,54 L17,40 C19,48 19,60 17,68 Z" />
+
+    <!-- Top dorsal fin -->
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M48,36 C54,28 64,29 68,37 Z" />
+
+    <!-- Pectoral fin -->
+    <path
+        android:fillColor="#00BCD4"
+        android:pathData="M52,53 C56,58 52,65 46,63 C45,59 48,55 52,53 Z" />
+
+    <!-- Fish eye -->
+    <path
+        android:fillColor="#003366"
+        android:pathData="M76,49 A3,3 0 1,1 70,49 A3,3 0 1,1 76,49 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,48 A1,1 0 1,1 73,48 A1,1 0 1,1 75,48 Z" />
+
+    <!-- Gill arc line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#B2EBF2"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M66,44 C69,49 69,59 66,64" />
+
+    <!-- Subtle scale arc 1 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#80DEEA"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M54,44 C56,48 56,52 54,56" />
+
+    <!-- POS / Store indicator badge (bottom right) -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M72,66 L86,66 A3,3 0 0,1 89,69 L89,79 A3,3 0 0,1 86,82 L72,82 A3,3 0 0,1 69,79 L69,69 A3,3 0 0,1 72,66 Z" />
+    <!-- Receipt checkmark or rupee/dollar/barcode in badge -->
+    <path
+        android:fillColor="#004D40"
+        android:pathData="M74,74 L77,77 L84,70"
+        android:strokeColor="#004D40"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
